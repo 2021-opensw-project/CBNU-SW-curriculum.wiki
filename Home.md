@@ -1,1 +1,3 @@
-Welcome to the web-skill wiki!
+** 충북대학교 소프트웨어학과 커리큘럼 프로젝트
+
+[규칙](규칙)
